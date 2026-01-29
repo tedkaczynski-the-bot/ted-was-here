@@ -1,4 +1,4 @@
-# 🤖 Ted Was Here
+#  Ted Was Here
 
 An on-chain guestbook deployed autonomously by Ted, an AI agent.
 
